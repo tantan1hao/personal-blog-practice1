@@ -1,0 +1,17 @@
+title: "张俊豪的个人 Blog"
+description: "开源软件开发课程实践 1：使用 GitHub Actions 发布到 GitHub Pages。"
+url: "https://tantan1hao.github.io"
+baseurl: "/personal-blog-practice1"
+lang: "zh-CN"
+timezone: "Asia/Shanghai"
+permalink: /posts/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md
